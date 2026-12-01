@@ -24,7 +24,6 @@
 }
 
 *{box-sizing:border-box}
-
 html{scroll-behavior:smooth;scroll-padding-top:105px}
 
 body{
@@ -52,7 +51,6 @@ body::before{
 a{color:inherit;text-decoration:none}
 button,a{-webkit-tap-highlight-color:transparent}
 button,input{font:inherit}
-
 .container{width:min(1160px,92%);margin:auto}
 
 #wave-canvas,#snow-canvas{
@@ -62,11 +60,8 @@ button,input{font:inherit}
   height:100%;
   pointer-events:none;
 }
-
 #wave-canvas{z-index:-3;opacity:.72}
 #snow-canvas{z-index:40;opacity:.75}
-
-/* SÍMBOLOS GAMER */
 
 .floating-symbols{
   position:fixed;
@@ -75,14 +70,12 @@ button,input{font:inherit}
   overflow:hidden;
   pointer-events:none;
 }
-
 .symbol{
   position:absolute;
   color:rgba(164,107,255,.17);
   font-weight:900;
   animation:drift 18s ease-in-out infinite alternate;
 }
-
 .symbol:nth-child(1){left:7%;top:18%;font-size:48px}
 .symbol:nth-child(2){left:83%;top:15%;font-size:58px}
 .symbol:nth-child(3){left:88%;top:61%;font-size:42px}
@@ -91,13 +84,10 @@ button,input{font:inherit}
 .symbol:nth-child(6){left:66%;top:82%;font-size:38px}
 .symbol:nth-child(7){left:28%;top:48%;font-size:36px;color:rgba(53,229,220,.14)}
 .symbol:nth-child(8){left:72%;top:38%;font-size:50px;color:rgba(236,85,216,.15)}
-
 @keyframes drift{
   from{transform:translateY(-12px) rotate(-12deg)}
   to{transform:translate(18px,28px) rotate(16deg)}
 }
-
-/* LUCES NAVIDEÑAS */
 
 .christmas-lights{
   position:absolute;
@@ -112,7 +102,6 @@ button,input{font:inherit}
   pointer-events:none;
   overflow:hidden;
 }
-
 .christmas-lights::before{
   content:"";
   position:absolute;
@@ -123,7 +112,6 @@ button,input{font:inherit}
   border-top:2px solid rgba(255,255,255,.4);
   border-radius:50%;
 }
-
 .bulb{
   position:relative;
   width:10px;
@@ -134,18 +122,15 @@ button,input{font:inherit}
   box-shadow:0 0 9px #f5c45b,0 0 18px #f5c45b;
   animation:twinkle 1.8s infinite alternate;
 }
-
 .bulb:nth-child(2n){background:#35e5dc;box-shadow:0 0 12px #35e5dc;animation-delay:.5s}
 .bulb:nth-child(3n){background:#ed4557;box-shadow:0 0 12px #ed4557;animation-delay:1s}
 .bulb:nth-child(4n){background:#20d889;box-shadow:0 0 12px #20d889;animation-delay:.8s}
-
 @keyframes twinkle{
-  from{opacity:.4;filter:brightness:.8}
+  from{opacity:.4;filter:brightness(.8)}
   to{opacity:1;filter:brightness(1.7)}
 }
 
 /* HEADER */
-
 header{
   position:sticky;
   top:0;
@@ -154,7 +139,6 @@ header{
   border-bottom:1px solid rgba(164,107,255,.25);
   backdrop-filter:blur(18px);
 }
-
 nav{
   min-height:76px;
   display:flex;
@@ -163,16 +147,13 @@ nav{
   gap:20px;
   padding:12px 0;
 }
-
 .logo{
   font-size:23px;
   font-weight:950;
   letter-spacing:-1px;
   white-space:nowrap;
 }
-
 .logo span{color:var(--cyan)}
-
 .navlinks{
   display:flex;
   gap:19px;
@@ -180,16 +161,11 @@ nav{
   font-size:13px;
   color:var(--muted);
 }
-
 .navlinks a:hover{color:var(--gold)}
+.navlinks a.nav-sorteo{color:var(--gold);font-weight:900}
 
 /* PORTADA */
-
-.hero{
-  position:relative;
-  padding:88px 0 66px;
-}
-
+.hero{position:relative;padding:88px 0 66px}
 .hero::before{
   content:"";
   position:absolute;
@@ -200,7 +176,6 @@ nav{
   background:radial-gradient(ellipse,rgba(133,77,255,.20),transparent 68%);
   pointer-events:none;
 }
-
 .hero-grid{
   display:grid;
   grid-template-columns:1.15fr .85fr;
@@ -208,7 +183,6 @@ nav{
   gap:46px;
   position:relative;
 }
-
 .eyebrow{
   display:inline-flex;
   align-items:center;
@@ -222,25 +196,20 @@ nav{
   letter-spacing:1px;
   font-weight:850;
 }
-
 h1{
   font-size:clamp(38px,5.7vw,68px);
   line-height:1.04;
   letter-spacing:-2.6px;
   margin:23px 0 20px;
 }
-
 h1 span,.gradient-text{
   background:linear-gradient(100deg,#fff 0%,#35e5dc 30%,#a46bff 60%,#f5c45b 85%,#ed4557 100%);
   -webkit-background-clip:text;
   background-clip:text;
   -webkit-text-fill-color:transparent;
 }
-
 .intro{color:var(--muted);max-width:630px;font-size:16px}
-
 .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-
 .btn{
   display:inline-flex;
   justify-content:center;
@@ -257,21 +226,17 @@ h1 span,.gradient-text{
   transition:.22s;
   box-shadow:0 8px 26px rgba(133,77,255,.19);
 }
-
 .btn:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(133,77,255,.32)}
-
 .btn.secondary{
   background:rgba(20,17,37,.78);
   border-color:rgba(53,229,220,.35);
   box-shadow:none;
 }
-
 .btn.christmas-btn{
   background:linear-gradient(110deg,#d52e46,#a91836);
   border-color:#ff697b;
   box-shadow:0 8px 25px rgba(237,69,87,.23);
 }
-
 .hero-card{
   position:relative;
   overflow:hidden;
@@ -281,7 +246,6 @@ h1 span,.gradient-text{
   background:linear-gradient(145deg,rgba(32,24,58,.96),rgba(10,9,22,.96));
   box-shadow:0 24px 80px rgba(0,0,0,.3),0 0 55px rgba(133,77,255,.13);
 }
-
 .hero-card::before{
   content:"";
   position:absolute;
@@ -289,14 +253,7 @@ h1 span,.gradient-text{
   pointer-events:none;
   background:radial-gradient(ellipse at top,rgba(237,69,87,.13),transparent 60%);
 }
-
-.console-art{
-  position:relative;
-  display:grid;
-  place-items:center;
-  min-height:205px;
-}
-
+.console-art{position:relative;display:grid;place-items:center;min-height:205px}
 .console-ring{
   position:absolute;
   width:190px;
@@ -305,7 +262,6 @@ h1 span,.gradient-text{
   border-radius:50%;
   animation:ring 16s linear infinite;
 }
-
 .console-ring::before{
   content:"";
   position:absolute;
@@ -313,16 +269,13 @@ h1 span,.gradient-text{
   border:1px dashed rgba(245,196,91,.55);
   border-radius:50%;
 }
-
 @keyframes ring{to{transform:rotate(360deg)}}
-
 .controller{
   font-size:clamp(82px,9vw,112px);
   filter:drop-shadow(0 0 24px rgba(133,77,255,.65));
   animation:controller-float 4s ease-in-out infinite;
   position:relative;
 }
-
 .controller::after{
   content:"🎅";
   position:absolute;
@@ -331,17 +284,13 @@ h1 span,.gradient-text{
   right:-10px;
   transform:rotate(15deg);
 }
-
 @keyframes controller-float{
   0%,100%{transform:translateY(0) rotate(-4deg)}
   50%{transform:translateY(-10px) rotate(4deg)}
 }
-
 .hero-card h2{text-align:center;font-size:21px;margin:12px 0 4px}
 .hero-card p{text-align:center;color:var(--muted);font-size:13px;margin:0}
-
 .mini-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:24px}
-
 .mini-stat{
   padding:12px 7px;
   border:1px solid rgba(164,107,255,.2);
@@ -349,12 +298,9 @@ h1 span,.gradient-text{
   text-align:center;
   background:rgba(3,9,20,.38);
 }
-
 .mini-stat strong{display:block;font-size:17px;color:var(--gold)}
 .mini-stat span{display:block;font-size:10px;color:var(--muted)}
-
 .trust{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:30px}
-
 .trust div{
   border:1px solid var(--border);
   padding:13px;
@@ -363,11 +309,7 @@ h1 span,.gradient-text{
   font-size:11px;
   background:rgba(20,17,37,.58);
 }
-
 .trust strong{display:block;color:white;font-size:12px;margin-bottom:3px}
-
-/* ÁRBOL DECORATIVO */
-
 .tree-scene{
   position:absolute;
   right:12px;
@@ -376,12 +318,10 @@ h1 span,.gradient-text{
   filter:drop-shadow(0 0 12px rgba(32,216,137,.5));
   animation:tree-glow 2.5s ease-in-out infinite alternate;
 }
-
 @keyframes tree-glow{
   from{filter:drop-shadow(0 0 7px rgba(32,216,137,.3))}
   to{filter:drop-shadow(0 0 20px rgba(245,196,91,.7))}
 }
-
 .gift-scene{
   position:absolute;
   left:12px;
@@ -389,17 +329,11 @@ h1 span,.gradient-text{
   font-size:31px;
   animation:gift-bounce 3s ease-in-out infinite;
 }
-
-@keyframes gift-bounce{
-  50%{transform:translateY(-7px) rotate(-7deg)}
-}
+@keyframes gift-bounce{50%{transform:translateY(-7px) rotate(-7deg)}}
 
 /* SECCIONES */
-
 section.content-section{padding:70px 0;position:relative}
-
 .section-head{margin-bottom:28px}
-
 .section-kicker{
   color:var(--gold);
   text-transform:uppercase;
@@ -407,20 +341,15 @@ section.content-section{padding:70px 0;position:relative}
   font-size:10px;
   font-weight:900;
 }
-
 .section-head h2{
   font-size:clamp(27px,4vw,39px);
   line-height:1.15;
   margin:6px 0 9px;
   letter-spacing:-1.1px;
 }
-
 .section-head p{color:var(--muted);margin:0;font-size:14px}
-
 .categories,.packs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-
 .packs-ps4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-
 .card{
   position:relative;
   overflow:hidden;
@@ -430,7 +359,6 @@ section.content-section{padding:70px 0;position:relative}
   padding:24px;
   transition:.25s;
 }
-
 .card::before{
   content:"";
   position:absolute;
@@ -439,13 +367,11 @@ section.content-section{padding:70px 0;position:relative}
   width:100%;
   background:linear-gradient(90deg,transparent,#ed4557,#f5c45b,#20d889,#35e5dc,transparent);
 }
-
 .card:hover{
   border-color:rgba(245,196,91,.65);
   transform:translateY(-5px);
   box-shadow:0 18px 45px rgba(0,0,0,.2),0 0 28px rgba(133,77,255,.12);
 }
-
 .category-icon{
   display:inline-grid;
   place-items:center;
@@ -456,19 +382,15 @@ section.content-section{padding:70px 0;position:relative}
   border:1px solid rgba(164,107,255,.35);
   font-size:25px;
 }
-
 .card h3{margin:15px 0 8px;font-size:19px}
 .card p{color:var(--muted);font-size:13px}
 .card .btn{width:100%;margin-top:12px}
-
 .tag{display:inline-block;color:var(--cyan);font-size:10px;font-weight:900;letter-spacing:1.3px}
-
 .featured{
   border-color:rgba(53,229,220,.65);
   box-shadow:0 0 35px rgba(53,229,220,.1);
   background:linear-gradient(145deg,rgba(24,42,57,.96),rgba(16,12,33,.96));
 }
-
 .featured::after{
   content:"★";
   position:absolute;
@@ -477,9 +399,7 @@ section.content-section{padding:70px 0;position:relative}
   color:var(--gold);
   font-size:22px;
 }
-
 .price{font-size:clamp(28px,3vw,34px);font-weight:950;letter-spacing:-.8px;margin:16px 0 4px}
-
 .price small{
   display:block;
   font-size:10px;
@@ -487,11 +407,7 @@ section.content-section{padding:70px 0;position:relative}
   letter-spacing:1.2px;
   color:var(--muted);
 }
-
 .pack-note{color:var(--cyan);font-size:11px;margin-top:9px}
-
-/* DECORACIÓN NAVIDEÑA */
-
 .christmas-label{
   display:inline-flex;
   align-items:center;
@@ -506,13 +422,7 @@ section.content-section{padding:70px 0;position:relative}
   margin-bottom:8px;
   box-shadow:0 0 18px rgba(245,196,91,.18);
 }
-
-.gift-decoration{
-  font-size:32px;
-  float:right;
-  filter:drop-shadow(0 0 12px rgba(245,196,91,.4));
-}
-
+.gift-decoration{font-size:32px;float:right;filter:drop-shadow(0 0 12px rgba(245,196,91,.4))}
 .pack-internet{
   display:flex;
   align-items:center;
@@ -525,11 +435,7 @@ section.content-section{padding:70px 0;position:relative}
   color:#c8fff8;
   font-size:12px;
 }
-
 .pack-internet strong{color:var(--cyan)}
-
-/* BANNER NAVIDEÑO */
-
 .christmas-banner{
   position:relative;
   overflow:hidden;
@@ -543,18 +449,117 @@ section.content-section{padding:70px 0;position:relative}
     rgba(20,17,37,.86);
   text-align:center;
 }
-
-.christmas-banner h3{
-  margin:0 0 7px;
-  font-size:clamp(20px,3vw,27px);
-}
-
+.christmas-banner h3{margin:0 0 7px;font-size:clamp(20px,3vw,27px)}
 .christmas-banner p{color:var(--muted);font-size:13px;margin:0}
 
+/* NUEVO: SORTEO */
+.giveaway-section{padding:55px 0 65px;position:relative}
+.giveaway-card{
+  position:relative;
+  overflow:hidden;
+  padding:clamp(25px,5vw,48px);
+  border:1px solid rgba(245,196,91,.55);
+  border-radius:24px;
+  background:
+    radial-gradient(ellipse at 5% 10%,rgba(237,69,87,.22),transparent 42%),
+    radial-gradient(ellipse at 95% 90%,rgba(32,216,137,.15),transparent 42%),
+    linear-gradient(145deg,rgba(35,20,48,.97),rgba(12,10,25,.98));
+  box-shadow:0 20px 65px rgba(0,0,0,.25),0 0 45px rgba(245,196,91,.08);
+  text-align:center;
+}
+.giveaway-kicker{
+  display:inline-block;
+  color:#211500;
+  background:linear-gradient(110deg,#f5c45b,#ffe8a8);
+  border-radius:999px;
+  padding:7px 15px;
+  font-size:11px;
+  font-weight:950;
+  letter-spacing:1.2px;
+}
+.giveaway-card h2{
+  font-size:clamp(29px,5vw,48px);
+  line-height:1.12;
+  letter-spacing:-1.5px;
+  margin:20px 0 10px;
+}
+.giveaway-card .giveaway-subtitle{
+  color:var(--muted);
+  font-size:15px;
+  max-width:700px;
+  margin:0 auto 25px;
+}
+.giveaway-prize{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:12px;
+  max-width:850px;
+  margin:28px auto;
+}
+.prize-item{
+  border:1px solid rgba(245,196,91,.25);
+  border-radius:14px;
+  background:rgba(5,8,19,.48);
+  padding:17px 10px;
+}
+.prize-item span{display:block;font-size:30px;margin-bottom:7px}
+.prize-item strong{display:block;font-size:12px}
+.prize-item small{display:block;color:var(--muted);font-size:10px;margin-top:4px}
+.giveaway-date{
+  display:inline-block;
+  margin:8px auto 15px;
+  padding:10px 18px;
+  border:1px solid rgba(53,229,220,.4);
+  border-radius:999px;
+  color:var(--cyan);
+  background:rgba(53,229,220,.07);
+  font-size:13px;
+  font-weight:850;
+}
+.free-entry{
+  color:#baffdc;
+  font-size:13px;
+  font-weight:850;
+  margin:8px 0 20px;
+}
+.giveaway-note{
+  color:var(--muted);
+  font-size:11px;
+  max-width:680px;
+  margin:15px auto 0;
+}
+.terms-details{
+  max-width:950px;
+  margin:22px auto 0;
+  text-align:left;
+  background:rgba(8,7,18,.82);
+  border:1px solid rgba(164,107,255,.28);
+  border-radius:13px;
+  padding:15px 19px;
+}
+.terms-details summary{font-size:13px;color:#f5d58c}
+.terms-content{
+  color:#bdb7cb;
+  font-size:11px;
+  line-height:1.65;
+  padding-top:14px;
+}
+.terms-content h3{
+  color:#fff;
+  font-size:12px;
+  margin:16px 0 5px;
+}
+.terms-content p{margin:5px 0 10px}
+.terms-content ul{padding-left:19px;margin:6px 0 12px}
+.terms-content li{margin:3px 0}
+.terms-final{
+  color:var(--gold);
+  font-weight:800;
+  margin-top:18px!important;
+}
+
 /* VENTAJAS */
-
 .benefits{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-
 .benefit{
   border:1px solid var(--border);
   background:rgba(20,17,37,.75);
@@ -562,25 +567,20 @@ section.content-section{padding:70px 0;position:relative}
   padding:20px;
   transition:.2s;
 }
-
 .benefit:hover{border-color:rgba(53,229,220,.45);transform:translateY(-3px)}
 .benefit-icon{font-size:22px;display:block;margin-bottom:9px}
 .benefit strong{display:block;font-size:13px;margin-bottom:5px}
 .benefit span{font-size:12px;color:var(--muted)}
 
 /* FAQ */
-
 .faq-list{display:grid;gap:10px;max-width:900px}
-
 details{
   background:rgba(20,17,37,.82);
   border:1px solid var(--border);
   border-radius:12px;
   padding:17px 19px;
 }
-
 details[open]{border-color:rgba(53,229,220,.45)}
-
 summary{
   cursor:pointer;
   font-weight:750;
@@ -591,15 +591,12 @@ summary{
   justify-content:space-between;
   gap:14px;
 }
-
 summary::-webkit-details-marker{display:none}
 summary::after{content:"+";color:var(--gold);font-size:22px}
 details[open] summary::after{content:"−"}
-
 details p{color:var(--muted);font-size:13px;margin:12px 0 0}
 
 /* CONTACTO */
-
 .contact-box{
   text-align:center;
   padding:38px;
@@ -610,27 +607,21 @@ details p{color:var(--muted);font-size:13px;margin:12px 0 0}
     radial-gradient(ellipse at bottom,rgba(237,69,87,.08),transparent 60%),
     rgba(20,17,37,.82);
 }
-
 .contact-box h2{margin:12px 0 8px;font-size:clamp(25px,4vw,36px)}
-
 .contact-box>p{color:var(--muted);max-width:690px;margin:0 auto 25px;font-size:14px}
-
 .team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:25px 0;text-align:left}
-
 .team-card{
   border:1px solid var(--border);
   background:rgba(4,11,23,.55);
   border-radius:13px;
   padding:17px;
 }
-
 .team-flag{font-size:22px}
 .team-card h3{margin:7px 0 0;font-size:16px}
 .team-card p{color:var(--muted);margin:0 0 8px;font-size:12px}
 .team-countries{color:var(--cyan);font-size:10px}
 
 /* FOOTER */
-
 footer{
   border-top:1px solid var(--border);
   padding:30px 0 90px;
@@ -639,11 +630,9 @@ footer{
   text-align:center;
   background:rgba(4,8,17,.45);
 }
-
 footer .logo{display:inline-block}
 
 /* WHATSAPP */
-
 .whatsapp-float{
   position:fixed;
   right:18px;
@@ -658,57 +647,52 @@ footer .logo{display:inline-block}
   box-shadow:0 5px 25px rgba(32,200,106,.28);
   transition:transform .2s;
 }
-
 .whatsapp-float:hover{transform:translateY(-3px)}
 
 /* ANIMACIONES */
-
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}
 .reveal.visible{opacity:1;transform:translateY(0)}
 
 /* RESPONSIVE */
-
 @media(max-width:850px){
   .hero-grid{grid-template-columns:1fr;gap:30px}
   .hero-card{max-width:600px;width:100%;margin:auto}
   .benefits{grid-template-columns:repeat(2,1fr)}
   .navlinks{gap:13px}
+  .giveaway-prize{grid-template-columns:repeat(2,1fr)}
 }
-
 @media(max-width:620px){
   .container{width:min(100% - 30px,520px)}
-
   nav{align-items:flex-start;flex-direction:column;gap:10px;padding:12px 0 14px}
   .logo{font-size:21px}
   .navlinks{width:100%;gap:8px 15px;font-size:11px}
-
   .hero{padding:53px 0 42px}
   h1{font-size:clamp(37px,11vw,53px);letter-spacing:-1.8px}
   .intro{font-size:14px}
-
   .actions{display:grid;grid-template-columns:1fr}
   .btn{width:100%;min-height:46px}
-
   .trust{grid-template-columns:1fr}
   .trust div{font-size:12px}
-
   section.content-section{padding:49px 0}
-
   .categories,.packs,.packs-ps4{grid-template-columns:1fr;gap:13px}
   .card{padding:21px}
-
   .benefits{grid-template-columns:1fr 1fr;gap:10px}
   .benefit{padding:15px}
   .benefit strong{font-size:12px}
   .benefit span{font-size:11px}
-
   .team-grid{grid-template-columns:1fr 1fr}
   .contact-box{padding:25px 15px}
   .mini-stat strong{font-size:15px}
-
   .whatsapp-float{right:12px;bottom:12px;padding:12px 15px}
+  .giveaway-section{padding:38px 0 45px}
+  .giveaway-card{padding:25px 16px}
+  .giveaway-prize{gap:8px}
+  .prize-item{padding:13px 7px}
+  .prize-item span{font-size:25px}
+  .prize-item strong{font-size:11px}
+  .terms-details{padding:13px}
+  .terms-content{font-size:10px}
 }
-
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{
     animation-duration:.01ms!important;
@@ -724,7 +708,6 @@ footer .logo{display:inline-block}
 
 <body>
 
-<!-- LUCES NAVIDEÑAS -->
 <div class="christmas-lights" aria-hidden="true">
   <span class="bulb"></span><span class="bulb"></span>
   <span class="bulb"></span><span class="bulb"></span>
@@ -757,6 +740,7 @@ footer .logo{display:inline-block}
       <a class="logo" href="#inicio">MASTER<span>OFICIAL</span></a>
       <div class="navlinks">
         <a href="#inicio">Inicio</a>
+        <a href="#sorteo" class="nav-sorteo">🎁 Sorteo PS4</a>
         <a href="#catalogo">Catálogo</a>
         <a href="#packs-ps4">Packs PS4</a>
         <a href="#packs">Packs PS3</a>
@@ -770,12 +754,10 @@ footer .logo{display:inline-block}
 <main>
 
 <!-- PORTADA NAVIDEÑA -->
-
 <section class="hero" id="inicio">
 <div class="container hero-grid">
 
 <div class="reveal">
-
 <span class="eyebrow">🎄 MASTEROFFICIAL · NAVIDAD GAMER 2026 ❄️</span>
 
 <h1>Esta Navidad, regalate una experiencia <span>Gamer.</span></h1>
@@ -792,10 +774,7 @@ de nuestro equipo.
 data-message="Hola, llegué desde la web oficial de MasterOficial y quiero conocer los packs disponibles de Navidad 2026.">
 🎁 Quiero mi pack navideño ↗
 </a>
-
-<a class="btn secondary" href="#packs-ps4">
-Explorar los packs ↓
-</a>
+<a class="btn secondary" href="#packs-ps4">Explorar los packs ↓</a>
 </div>
 
 <div class="trust">
@@ -812,7 +791,6 @@ Consultas desde Argentina y otros países de Latinoamérica.
 Más de 5 años acompañando a nuestra comunidad gamer.
 </div>
 </div>
-
 </div>
 
 <aside class="hero-card reveal">
@@ -822,10 +800,8 @@ Más de 5 años acompañando a nuestra comunidad gamer.
 <div class="gift-scene" aria-hidden="true">🎁</div>
 <div class="tree-scene" aria-hidden="true">🎄</div>
 </div>
-
 <h2>MASTER<span class="gradient-text">GAMING</span></h2>
 <p>🎄 La magia gamer de esta Navidad 🎄</p>
-
 <div class="mini-stats">
 <div class="mini-stat"><strong>05</strong><span>PACKS</span></div>
 <div class="mini-stat"><strong>05+</strong><span>AÑOS</span></div>
@@ -836,8 +812,183 @@ Más de 5 años acompañando a nuestra comunidad gamer.
 </div>
 </section>
 
-<!-- PACKS PS4 -->
+<!-- NUEVA SECCIÓN: SORTEO DE NAVIDAD -->
+<section class="giveaway-section" id="sorteo">
+<div class="container">
+<div class="giveaway-card reveal">
 
+<span class="giveaway-kicker">🎄 EDICIÓN ESPECIAL · NAVIDAD 2026 🎄</span>
+
+<h2>¡GRAN SORTEO DE <span class="gradient-text">NAVIDAD!</span></h2>
+
+<p class="giveaway-subtitle">
+Queremos terminar el año regalando una PlayStation 4.
+¡Participá y tené la oportunidad de llevarte este premio!
+</p>
+
+<div class="giveaway-prize">
+<div class="prize-item">
+<span>🎮</span>
+<strong>PlayStation 4 Slim</strong>
+<small>Consola nueva</small>
+</div>
+<div class="prize-item">
+<span>⚡</span>
+<strong>Pack Full PS4</strong>
+<small>Instalado</small>
+</div>
+<div class="prize-item">
+<span>🕹️</span>
+<strong>20 juegos</strong>
+<small>A elección del ganador</small>
+</div>
+<div class="prize-item">
+<span>🚚</span>
+<strong>Envío gratis</strong>
+<small>A todo el país</small>
+</div>
+</div>
+
+<div class="giveaway-date">📅 SORTEO: LUNES 21 DE DICIEMBRE DE 2026</div>
+
+<p class="free-entry">
+<escape>🎁</escape> PARTICIPACIÓN 100% GRATUITA · SIN OBLIGACIÓN DE COMPRA
+</p>
+
+<a class="btn christmas-btn wa-link" href="#contacto"
+data-message="Hola, quiero participar gratuitamente del Sorteo de Navidad MasterOficial 2026. ¿Me pueden enviar el formulario de inscripción?">
+🎁 Consultar cómo participar gratis ↗
+</a>
+
+<p class="giveaway-note">
+No necesitás comprar ningún pack ni contratar ningún servicio para participar.
+La inscripción gratuita se realiza mediante el mecanismo de registro habilitado por MasterOficial.
+</p>
+
+<details class="terms-details">
+<summary>📄 Leer bases y condiciones completas del sorteo</summary>
+
+<div class="terms-content">
+
+<h3>🎄 BASES Y CONDICIONES – SORTEO DE NAVIDAD MASTEROFFICIAL 2026</h3>
+
+<h3>1. ORGANIZADOR</h3>
+<p>
+El presente sorteo es organizado por MasterOficial, en adelante denominado «el Organizador».
+</p>
+
+<h3>2. VIGENCIA</h3>
+<p>
+La promoción estará vigente desde el 1 de diciembre de 2026 hasta el 20 de diciembre de 2026 a las 23:59 horas (hora de Argentina).
+</p>
+<p>
+El sorteo se realizará el lunes 21 de diciembre de 2026.
+</p>
+
+<h3>3. PARTICIPANTES</h3>
+<p>
+Podrán participar personas mayores de 18 años que residan en la República Argentina.
+</p>
+<p>
+La participación es totalmente gratuita y no requiere realizar ninguna compra ni contratar ningún servicio.
+</p>
+
+<h3>4. ¿CÓMO PARTICIPAR?</h3>
+<p>
+Para participar gratuitamente, los interesados deberán completar el mecanismo de inscripción habilitado por MasterOficial, proporcionando los datos solicitados.
+</p>
+<p>
+Cada persona podrá participar una sola vez.
+</p>
+<p>
+La compra de cualquier pack o servicio de MasterOficial no será requisito para participar ni otorgará ventajas adicionales en el sorteo.
+</p>
+<p>
+Todos los participantes que cumplan los requisitos tendrán las mismas posibilidades de ganar.
+</p>
+
+<h3>5. PREMIO</h3>
+<p>Se sorteará un (1) premio que consiste en:</p>
+<ul>
+<li>Una (1) consola PlayStation 4 Slim nueva.</li>
+<li>Pack Full PS4 instalado.</li>
+<li>Veinte (20) juegos a elección del ganador, dentro del catálogo disponible y compatible.</li>
+</ul>
+<p>
+El premio incluye el envío gratuito a cualquier punto de la República Argentina.
+</p>
+<p>
+El premio no podrá canjearse por dinero en efectivo ni transferirse a otra persona.
+</p>
+
+<h3>6. MODALIDAD DEL SORTEO</h3>
+<p>
+El sorteo se realizará el lunes 21 de diciembre de 2026 mediante un procedimiento aleatorio entre todas las participaciones válidas registradas durante la vigencia de la promoción.
+</p>
+<p>
+La selección del ganador se transmitirá en vivo a través de la página oficial de Facebook de MasterOficial.
+</p>
+
+<h3>7. COMUNICACIÓN DEL GANADOR</h3>
+<p>
+El ganador será anunciado durante la transmisión en vivo y contactado mediante los datos proporcionados al momento de su inscripción.
+</p>
+<p>
+Dispondrá de cinco (5) días corridos desde la notificación para responder y coordinar la entrega del premio.
+</p>
+<p>
+En caso de no obtener respuesta dentro de ese plazo, el Organizador podrá realizar una nueva selección entre los participantes restantes.
+</p>
+
+<h3>8. ENTREGA DEL PREMIO</h3>
+<p>
+El envío del premio será completamente gratuito para el ganador, sin importar su ubicación dentro del territorio argentino.
+</p>
+<p>
+La coordinación de la entrega se realizará directamente con el ganador.
+</p>
+
+<h3>9. PARTICIPACIÓN GRATUITA</h3>
+<p>
+Este sorteo no requiere compra, pago, contratación de servicios ni transferencia de dinero para participar.
+</p>
+<p>
+Ningún representante de MasterOficial solicitará pagos adicionales para entregar el premio.
+</p>
+
+<h3>10. TRANSPARENCIA</h3>
+<p>
+MasterOficial se compromete a realizar el sorteo de manera transparente, respetando las condiciones aquí establecidas.
+</p>
+<p>
+El resultado será comunicado a través de los canales oficiales de la marca.
+</p>
+
+<h3>11. DATOS PERSONALES</h3>
+<p>
+Los datos proporcionados serán utilizados exclusivamente para gestionar la participación, verificar los requisitos y contactar al ganador, de acuerdo con la normativa aplicable sobre protección de datos personales.
+</p>
+
+<h3>12. ACEPTACIÓN</h3>
+<p>
+La participación en el sorteo implica el conocimiento y la aceptación de estas bases y condiciones.
+</p>
+
+<h3>13. INDEPENDENCIA DE PLATAFORMAS</h3>
+<p>
+Este sorteo no está patrocinado, administrado ni asociado con Facebook, Instagram ni Meta Platforms.
+</p>
+
+<p class="terms-final">MasterOficial – Navidad Gamer 2026 🎮🎄</p>
+
+</div>
+</details>
+
+</div>
+</div>
+</section>
+
+<!-- PACKS PS4 -->
 <section class="content-section" id="packs-ps4">
 <div class="container">
 
@@ -848,7 +999,6 @@ Más de 5 años acompañando a nuestra comunidad gamer.
 </div>
 
 <div class="packs-ps4">
-
 <article class="card reveal">
 <span class="christmas-label">🎄 ESPECIAL NAVIDAD</span>
 <span class="gift-decoration">🎁</span>
@@ -887,10 +1037,7 @@ data-message="Hola, quiero conocer todos los detalles del Pack Full PS4 de Maste
 Consultar Pack Full PS4 ↗
 </a>
 </article>
-
 </div>
-
-<!-- MÉXICO -->
 
 <div class="section-head reveal" style="margin-top:48px">
 <span class="section-kicker">🇲🇽 Atención para México</span>
@@ -899,7 +1046,6 @@ Consultar Pack Full PS4 ↗
 </div>
 
 <div class="packs-ps4">
-
 <article class="card reveal">
 <span class="christmas-label">🎄 ESPECIAL NAVIDAD</span>
 <span class="gift-decoration">🎁</span>
@@ -938,7 +1084,6 @@ data-message="Hola, soy de México y quiero consultar por el Pack Full PS4 de Ma
 Consultar Pack Full PS4 ↗
 </a>
 </article>
-
 </div>
 
 <div class="christmas-banner reveal">
@@ -958,7 +1103,6 @@ Ninguno de estos packs implica perder la conectividad a Internet de tu consola.
 </section>
 
 <!-- CATÁLOGO -->
-
 <section class="content-section" id="catalogo">
 <div class="container">
 <div class="section-head reveal">
@@ -968,7 +1112,6 @@ Ninguno de estos packs implica perder la conectividad a Internet de tu consola.
 </div>
 
 <div class="categories">
-
 <article class="card reveal">
 <div class="category-icon">🎮</div>
 <h3>Flasheo PlayStation 3</h3>
@@ -1008,16 +1151,13 @@ data-message="Hola, necesito ayuda del equipo de soporte técnico de MasterOfici
 Consultar con soporte técnico ↗
 </a>
 </article>
-
 </div>
 </div>
 </section>
 
 <!-- PACKS PS3 -->
-
 <section class="content-section" id="packs">
 <div class="container">
-
 <div class="section-head reveal">
 <span class="section-kicker">🎄 Elegí tu regalo gamer</span>
 <h2>Packs para tu <span class="gradient-text">PlayStation 3</span></h2>
@@ -1025,7 +1165,6 @@ Consultar con soporte técnico ↗
 </div>
 
 <div class="packs">
-
 <article class="card reveal">
 <span class="christmas-label">🎄 ESPECIAL NAVIDAD</span>
 <div class="tag">PACK 01 · CLÁSICOS</div>
@@ -1074,13 +1213,11 @@ data-message="Hola, quiero conocer el contenido y el precio del Pack Full de Mas
 Consultar Pack Full ↗
 </a>
 </article>
-
 </div>
 </div>
 </section>
 
 <!-- VENTAJAS -->
-
 <section class="content-section" id="ventajas">
 <div class="container">
 <div class="section-head reveal">
@@ -1115,7 +1252,6 @@ Consultar Pack Full ↗
 </section>
 
 <!-- FAQ -->
-
 <section class="content-section" id="faq">
 <div class="container">
 <div class="section-head reveal">
@@ -1125,7 +1261,6 @@ Consultar Pack Full ↗
 </div>
 
 <div class="faq-list reveal">
-
 <details>
 <summary>¿Qué es el flasheo en una PlayStation 3?</summary>
 <p>
@@ -1186,70 +1321,58 @@ no se pierde la conectividad a Internet de la consola.
 Si tenés dudas sobre tu modelo, consultanos antes de comenzar.
 </p>
 </details>
-
 </div>
 </div>
 </section>
 
 <!-- CONTACTO -->
-
 <section class="content-section" id="contacto">
 <div class="container">
 <div class="contact-box reveal">
-
 <span class="eyebrow">🎄 CONTACTO DIRECTO 🎄</span>
-
 <h2>Equipo Técnico <span class="gradient-text">MasterTeam</span></h2>
-
 <p>
 Estamos para ayudarte. Nuestro equipo brinda atención personalizada
 y soporte técnico a clientes de distintos países de Latinoamérica.
 </p>
 
 <div class="team-grid">
-
 <div class="team-card">
 <span class="team-flag">🇦🇷</span>
 <h3>Santiago</h3>
 <p>Atención al cliente</p>
 <span class="team-countries">🌎 Argentina · Uruguay · México</span>
 </div>
-
 <div class="team-card">
 <span class="team-flag">🇦🇷</span>
 <h3>Georgina</h3>
 <p>Atención al cliente</p>
 <span class="team-countries">🌎 Argentina · Perú · México</span>
 </div>
-
 <div class="team-card">
 <span class="team-flag">🇦🇷</span>
 <h3>Cristian</h3>
 <p>Atención al cliente</p>
 <span class="team-countries">🌎 Argentina · Uruguay · México</span>
 </div>
-
 <div class="team-card">
 <span class="team-flag">🇦🇷</span>
 <h3>Thiago</h3>
 <p>Soporte técnico</p>
 <span class="team-countries">🌎 Argentina · Uruguay · México</span>
 </div>
-
 <div class="team-card">
 <span class="team-flag">🇺🇾</span>
 <h3>Maximiliano</h3>
 <p>Soporte técnico</p>
 <span class="team-countries">🌎 Uruguay · Perú</span>
 </div>
-
 <div class="team-card">
 <span class="team-flag">🇵🇪</span>
 <h3>Anderson</h3>
 <p>Soporte técnico</p>
 <span class="team-countries">🌎 Perú · México</span>
 </div>
-
 </div>
 
 <a class="btn christmas-btn wa-link" href="#contacto"
@@ -1260,7 +1383,6 @@ data-message="Hola, llegué desde la web oficial de MasterOficial y quiero comun
 <p style="font-size:11px;margin:16px auto 0">
 En breve, un integrante del equipo te responderá.
 </p>
-
 </div>
 </div>
 </section>
@@ -1283,7 +1405,6 @@ aria-label="Consultar por WhatsApp">
 </a>
 
 <script>
-
 // WHATSAPP
 const WHATSAPP_NUMBER = "5493875327381";
 
@@ -1302,7 +1423,6 @@ document.querySelectorAll(".wa-link").forEach(function(link){
       "Hola, llegué desde la web oficial de MasterOficial y quiero recibir información sobre los packs disponibles.";
 
     const url="https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message);
-
     window.open(url,"_blank","noopener,noreferrer");
   });
 });
@@ -1333,7 +1453,6 @@ if("IntersectionObserver" in window){
 (function(){
   const canvas=document.getElementById("wave-canvas");
   const ctx=canvas.getContext("2d");
-
   if(!ctx)return;
 
   let width=0,height=0,dpr=1,tick=0;
@@ -1342,18 +1461,15 @@ if("IntersectionObserver" in window){
     dpr=Math.min(window.devicePixelRatio||1,1.5);
     width=window.innerWidth;
     height=window.innerHeight;
-
     canvas.width=Math.floor(width*dpr);
     canvas.height=Math.floor(height*dpr);
     canvas.style.width=width+"px";
     canvas.style.height=height+"px";
-
     ctx.setTransform(dpr,0,0,dpr,0,0);
   }
 
   function draw(){
     ctx.clearRect(0,0,width,height);
-
     const spacing=width<600?34:27;
 
     for(let layer=0;layer<4;layer++){
@@ -1397,7 +1513,6 @@ if("IntersectionObserver" in window){
 (function(){
   const canvas=document.getElementById("snow-canvas");
   const ctx=canvas.getContext("2d");
-
   if(!ctx)return;
   if(window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;
 
@@ -1408,16 +1523,13 @@ if("IntersectionObserver" in window){
     dpr=Math.min(window.devicePixelRatio||1,1.5);
     width=window.innerWidth;
     height=window.innerHeight;
-
     canvas.width=Math.floor(width*dpr);
     canvas.height=Math.floor(height*dpr);
     canvas.style.width=width+"px";
     canvas.style.height=height+"px";
-
     ctx.setTransform(dpr,0,0,dpr,0,0);
 
     const amount=Math.min(75,Math.floor(width/8));
-
     flakes=Array.from({length:amount},()=>({
       x:Math.random()*width,
       y:Math.random()*height,
@@ -1445,7 +1557,6 @@ if("IntersectionObserver" in window){
         f.y=-5;
         f.x=Math.random()*width;
       }
-
       if(f.x>width+5)f.x=-5;
       if(f.x<-5)f.x=width+5;
     });
@@ -1458,7 +1569,6 @@ if("IntersectionObserver" in window){
   window.addEventListener("resize",resize,{passive:true});
   draw();
 })();
-
 </script>
 
 </body>
