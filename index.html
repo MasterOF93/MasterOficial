@@ -5,29 +5,27 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#090812">
-<meta name="description" content="MasterOficial: edición especial Navidad 2026. Packs digitales para PlayStation y atención personalizada.">
+<meta name="description" content="MasterOficial: Navidad Gamer 2026. Packs digitales para PlayStation y atención personalizada.">
 <title>MasterOficial | Navidad Gamer 2026</title>
 
 <style>
 :root {
   --bg:#090812;
-  --panel:rgba(20,17,37,.90);
+  --panel:rgba(20,17,37,.94);
   --blue:#854dff;
   --cyan:#35e5dc;
   --violet:#a46bff;
   --green:#20d889;
   --gold:#f5c45b;
-  --white:#f8f6ff;
-  --muted:#b7b1cb;
-  --border:rgba(164,107,255,.28);
+  --red:#ed4557;
+  --white:#fffaff;
+  --muted:#c1bbd0;
+  --border:rgba(164,107,255,.30);
 }
 
 *{box-sizing:border-box}
 
-html{
-  scroll-behavior:smooth;
-  scroll-padding-top:105px;
-}
+html{scroll-behavior:smooth;scroll-padding-top:105px}
 
 body{
   margin:0;
@@ -42,12 +40,12 @@ body::before{
   content:"";
   position:fixed;
   inset:0;
-  z-index:-3;
+  z-index:-5;
   pointer-events:none;
   background:
     radial-gradient(ellipse at 10% 12%,rgba(133,77,255,.20),transparent 35%),
     radial-gradient(ellipse at 90% 25%,rgba(53,229,220,.12),transparent 33%),
-    radial-gradient(ellipse at 50% 95%,rgba(32,216,137,.08),transparent 40%),
+    radial-gradient(ellipse at 50% 95%,rgba(32,216,137,.12),transparent 40%),
     #090812;
 }
 
@@ -55,12 +53,7 @@ a{color:inherit;text-decoration:none}
 button,a{-webkit-tap-highlight-color:transparent}
 button,input{font:inherit}
 
-.container{
-  width:min(1160px,92%);
-  margin:auto;
-}
-
-/* FONDO ANIMADO */
+.container{width:min(1160px,92%);margin:auto}
 
 #wave-canvas,#snow-canvas{
   position:fixed;
@@ -70,15 +63,15 @@ button,input{font:inherit}
   pointer-events:none;
 }
 
-#wave-canvas{z-index:-2;opacity:.72}
-#snow-canvas{z-index:40;opacity:.65}
+#wave-canvas{z-index:-3;opacity:.72}
+#snow-canvas{z-index:40;opacity:.75}
 
 /* SÍMBOLOS GAMER */
 
 .floating-symbols{
   position:fixed;
   inset:0;
-  z-index:-1;
+  z-index:-2;
   overflow:hidden;
   pointer-events:none;
 }
@@ -111,7 +104,7 @@ button,input{font:inherit}
   top:0;
   left:0;
   width:100%;
-  height:39px;
+  height:43px;
   display:flex;
   justify-content:space-around;
   align-items:flex-start;
@@ -127,14 +120,14 @@ button,input{font:inherit}
   left:-2%;
   width:104%;
   height:18px;
-  border-top:2px solid rgba(255,255,255,.35);
+  border-top:2px solid rgba(255,255,255,.4);
   border-radius:50%;
 }
 
 .bulb{
   position:relative;
-  width:9px;
-  height:13px;
+  width:10px;
+  height:14px;
   border-radius:50%;
   margin-top:7px;
   background:#f5c45b;
@@ -143,12 +136,12 @@ button,input{font:inherit}
 }
 
 .bulb:nth-child(2n){background:#35e5dc;box-shadow:0 0 12px #35e5dc;animation-delay:.5s}
-.bulb:nth-child(3n){background:#a46bff;box-shadow:0 0 12px #a46bff;animation-delay:1s}
+.bulb:nth-child(3n){background:#ed4557;box-shadow:0 0 12px #ed4557;animation-delay:1s}
 .bulb:nth-child(4n){background:#20d889;box-shadow:0 0 12px #20d889;animation-delay:.8s}
 
 @keyframes twinkle{
-  from{opacity:.45;filter:brightness(.8)}
-  to{opacity:1;filter:brightness(1.5)}
+  from{opacity:.4;filter:brightness:.8}
+  to{opacity:1;filter:brightness(1.7)}
 }
 
 /* HEADER */
@@ -157,7 +150,7 @@ header{
   position:sticky;
   top:0;
   z-index:50;
-  background:rgba(9,8,18,.92);
+  background:rgba(9,8,18,.94);
   border-bottom:1px solid rgba(164,107,255,.25);
   backdrop-filter:blur(18px);
 }
@@ -188,7 +181,7 @@ nav{
   color:var(--muted);
 }
 
-.navlinks a:hover{color:var(--cyan)}
+.navlinks a:hover{color:var(--gold)}
 
 /* PORTADA */
 
@@ -220,14 +213,14 @@ nav{
   display:inline-flex;
   align-items:center;
   gap:8px;
-  color:var(--cyan);
-  border:1px solid rgba(53,229,220,.35);
-  background:rgba(53,229,220,.07);
+  color:var(--gold);
+  border:1px solid rgba(245,196,91,.4);
+  background:rgba(245,196,91,.08);
   border-radius:999px;
-  padding:7px 14px;
+  padding:8px 15px;
   font-size:11px;
   letter-spacing:1px;
-  font-weight:800;
+  font-weight:850;
 }
 
 h1{
@@ -238,24 +231,15 @@ h1{
 }
 
 h1 span,.gradient-text{
-  background:linear-gradient(100deg,#fff 0%,#35e5dc 38%,#a46bff 75%,#f5c45b 100%);
+  background:linear-gradient(100deg,#fff 0%,#35e5dc 30%,#a46bff 60%,#f5c45b 85%,#ed4557 100%);
   -webkit-background-clip:text;
   background-clip:text;
   -webkit-text-fill-color:transparent;
 }
 
-.intro{
-  color:var(--muted);
-  max-width:630px;
-  font-size:16px;
-}
+.intro{color:var(--muted);max-width:630px;font-size:16px}
 
-.actions{
-  display:flex;
-  gap:12px;
-  flex-wrap:wrap;
-  margin-top:28px;
-}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
 
 .btn{
   display:inline-flex;
@@ -274,10 +258,7 @@ h1 span,.gradient-text{
   box-shadow:0 8px 26px rgba(133,77,255,.19);
 }
 
-.btn:hover{
-  transform:translateY(-3px);
-  box-shadow:0 12px 32px rgba(133,77,255,.32);
-}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(133,77,255,.32)}
 
 .btn.secondary{
   background:rgba(20,17,37,.78);
@@ -285,14 +266,28 @@ h1 span,.gradient-text{
   box-shadow:none;
 }
 
+.btn.christmas-btn{
+  background:linear-gradient(110deg,#d52e46,#a91836);
+  border-color:#ff697b;
+  box-shadow:0 8px 25px rgba(237,69,87,.23);
+}
+
 .hero-card{
   position:relative;
   overflow:hidden;
   padding:32px;
-  border:1px solid rgba(164,107,255,.42);
+  border:1px solid rgba(245,196,91,.35);
   border-radius:24px;
-  background:linear-gradient(145deg,rgba(32,24,58,.94),rgba(10,9,22,.94));
+  background:linear-gradient(145deg,rgba(32,24,58,.96),rgba(10,9,22,.96));
   box-shadow:0 24px 80px rgba(0,0,0,.3),0 0 55px rgba(133,77,255,.13);
+}
+
+.hero-card::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  background:radial-gradient(ellipse at top,rgba(237,69,87,.13),transparent 60%);
 }
 
 .console-art{
@@ -306,7 +301,7 @@ h1 span,.gradient-text{
   position:absolute;
   width:190px;
   height:190px;
-  border:1px solid rgba(53,229,220,.28);
+  border:1px solid rgba(53,229,220,.35);
   border-radius:50%;
   animation:ring 16s linear infinite;
 }
@@ -315,7 +310,7 @@ h1 span,.gradient-text{
   content:"";
   position:absolute;
   inset:18px;
-  border:1px dashed rgba(164,107,255,.5);
+  border:1px dashed rgba(245,196,91,.55);
   border-radius:50%;
 }
 
@@ -345,12 +340,7 @@ h1 span,.gradient-text{
 .hero-card h2{text-align:center;font-size:21px;margin:12px 0 4px}
 .hero-card p{text-align:center;color:var(--muted);font-size:13px;margin:0}
 
-.mini-stats{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:8px;
-  margin-top:24px;
-}
+.mini-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:24px}
 
 .mini-stat{
   padding:12px 7px;
@@ -360,15 +350,10 @@ h1 span,.gradient-text{
   background:rgba(3,9,20,.38);
 }
 
-.mini-stat strong{display:block;font-size:17px;color:var(--cyan)}
+.mini-stat strong{display:block;font-size:17px;color:var(--gold)}
 .mini-stat span{display:block;font-size:10px;color:var(--muted)}
 
-.trust{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:10px;
-  margin-top:30px;
-}
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:30px}
 
 .trust div{
   border:1px solid var(--border);
@@ -381,17 +366,42 @@ h1 span,.gradient-text{
 
 .trust strong{display:block;color:white;font-size:12px;margin-bottom:3px}
 
+/* ÁRBOL DECORATIVO */
+
+.tree-scene{
+  position:absolute;
+  right:12px;
+  bottom:12px;
+  font-size:40px;
+  filter:drop-shadow(0 0 12px rgba(32,216,137,.5));
+  animation:tree-glow 2.5s ease-in-out infinite alternate;
+}
+
+@keyframes tree-glow{
+  from{filter:drop-shadow(0 0 7px rgba(32,216,137,.3))}
+  to{filter:drop-shadow(0 0 20px rgba(245,196,91,.7))}
+}
+
+.gift-scene{
+  position:absolute;
+  left:12px;
+  bottom:12px;
+  font-size:31px;
+  animation:gift-bounce 3s ease-in-out infinite;
+}
+
+@keyframes gift-bounce{
+  50%{transform:translateY(-7px) rotate(-7deg)}
+}
+
 /* SECCIONES */
 
-section.content-section{
-  padding:70px 0;
-  position:relative;
-}
+section.content-section{padding:70px 0;position:relative}
 
 .section-head{margin-bottom:28px}
 
 .section-kicker{
-  color:var(--cyan);
+  color:var(--gold);
   text-transform:uppercase;
   letter-spacing:2px;
   font-size:10px;
@@ -407,23 +417,15 @@ section.content-section{
 
 .section-head p{color:var(--muted);margin:0;font-size:14px}
 
-.categories,.packs{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:18px;
-}
+.categories,.packs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 
-.packs-ps4{
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:20px;
-}
+.packs-ps4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 
 .card{
   position:relative;
   overflow:hidden;
   border:1px solid var(--border);
-  background:linear-gradient(145deg,rgba(27,22,48,.92),rgba(10,9,22,.94));
+  background:linear-gradient(145deg,rgba(27,22,48,.94),rgba(10,9,22,.96));
   border-radius:17px;
   padding:24px;
   transition:.25s;
@@ -433,13 +435,13 @@ section.content-section{
   content:"";
   position:absolute;
   inset:0 auto auto 0;
-  height:1px;
+  height:2px;
   width:100%;
-  background:linear-gradient(90deg,transparent,rgba(53,229,220,.65),rgba(245,196,91,.65),transparent);
+  background:linear-gradient(90deg,transparent,#ed4557,#f5c45b,#20d889,#35e5dc,transparent);
 }
 
 .card:hover{
-  border-color:rgba(53,229,220,.6);
+  border-color:rgba(245,196,91,.65);
   transform:translateY(-5px);
   box-shadow:0 18px 45px rgba(0,0,0,.2),0 0 28px rgba(133,77,255,.12);
 }
@@ -459,13 +461,7 @@ section.content-section{
 .card p{color:var(--muted);font-size:13px}
 .card .btn{width:100%;margin-top:12px}
 
-.tag{
-  display:inline-block;
-  color:var(--cyan);
-  font-size:10px;
-  font-weight:900;
-  letter-spacing:1.3px;
-}
+.tag{display:inline-block;color:var(--cyan);font-size:10px;font-weight:900;letter-spacing:1.3px}
 
 .featured{
   border-color:rgba(53,229,220,.65);
@@ -478,16 +474,11 @@ section.content-section{
   position:absolute;
   right:20px;
   top:17px;
-  color:rgba(53,229,220,.55);
+  color:var(--gold);
   font-size:22px;
 }
 
-.price{
-  font-size:clamp(28px,3vw,34px);
-  font-weight:950;
-  letter-spacing:-.8px;
-  margin:16px 0 4px;
-}
+.price{font-size:clamp(28px,3vw,34px);font-weight:950;letter-spacing:-.8px;margin:16px 0 4px}
 
 .price small{
   display:block;
@@ -499,7 +490,7 @@ section.content-section{
 
 .pack-note{color:var(--cyan);font-size:11px;margin-top:9px}
 
-/* DECORACIÓN ESPECIAL NAVIDAD */
+/* DECORACIÓN NAVIDEÑA */
 
 .christmas-label{
   display:inline-flex;
@@ -537,13 +528,32 @@ section.content-section{
 
 .pack-internet strong{color:var(--cyan)}
 
+/* BANNER NAVIDEÑO */
+
+.christmas-banner{
+  position:relative;
+  overflow:hidden;
+  margin:38px 0;
+  padding:27px 25px;
+  border-radius:17px;
+  border:1px solid rgba(245,196,91,.35);
+  background:
+    radial-gradient(ellipse at 10% 50%,rgba(237,69,87,.19),transparent 45%),
+    radial-gradient(ellipse at 90% 50%,rgba(32,216,137,.14),transparent 45%),
+    rgba(20,17,37,.86);
+  text-align:center;
+}
+
+.christmas-banner h3{
+  margin:0 0 7px;
+  font-size:clamp(20px,3vw,27px);
+}
+
+.christmas-banner p{color:var(--muted);font-size:13px;margin:0}
+
 /* VENTAJAS */
 
-.benefits{
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:14px;
-}
+.benefits{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 
 .benefit{
   border:1px solid var(--border);
@@ -583,7 +593,7 @@ summary{
 }
 
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--cyan);font-size:22px}
+summary::after{content:"+";color:var(--gold);font-size:22px}
 details[open] summary::after{content:"−"}
 
 details p{color:var(--muted);font-size:13px;margin:12px 0 0}
@@ -593,27 +603,19 @@ details p{color:var(--muted);font-size:13px;margin:12px 0 0}
 .contact-box{
   text-align:center;
   padding:38px;
-  border:1px solid rgba(164,107,255,.45);
+  border:1px solid rgba(245,196,91,.4);
   border-radius:22px;
-  background:radial-gradient(ellipse at top,rgba(133,77,255,.19),transparent 60%),rgba(20,17,37,.82);
+  background:
+    radial-gradient(ellipse at top,rgba(133,77,255,.19),transparent 60%),
+    radial-gradient(ellipse at bottom,rgba(237,69,87,.08),transparent 60%),
+    rgba(20,17,37,.82);
 }
 
 .contact-box h2{margin:12px 0 8px;font-size:clamp(25px,4vw,36px)}
 
-.contact-box>p{
-  color:var(--muted);
-  max-width:690px;
-  margin:0 auto 25px;
-  font-size:14px;
-}
+.contact-box>p{color:var(--muted);max-width:690px;margin:0 auto 25px;font-size:14px}
 
-.team-grid{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:13px;
-  margin:25px 0;
-  text-align:left;
-}
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:25px 0;text-align:left}
 
 .team-card{
   border:1px solid var(--border);
@@ -661,12 +663,7 @@ footer .logo{display:inline-block}
 
 /* ANIMACIONES */
 
-.reveal{
-  opacity:0;
-  transform:translateY(18px);
-  transition:opacity .65s ease,transform .65s ease;
-}
-
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}
 .reveal.visible{opacity:1;transform:translateY(0)}
 
 /* RESPONSIVE */
@@ -681,20 +678,9 @@ footer .logo{display:inline-block}
 @media(max-width:620px){
   .container{width:min(100% - 30px,520px)}
 
-  nav{
-    align-items:flex-start;
-    flex-direction:column;
-    gap:10px;
-    padding:12px 0 14px;
-  }
-
+  nav{align-items:flex-start;flex-direction:column;gap:10px;padding:12px 0 14px}
   .logo{font-size:21px}
-
-  .navlinks{
-    width:100%;
-    gap:8px 15px;
-    font-size:11px;
-  }
+  .navlinks{width:100%;gap:8px 15px;font-size:11px}
 
   .hero{padding:53px 0 42px}
   h1{font-size:clamp(37px,11vw,53px);letter-spacing:-1.8px}
@@ -708,11 +694,7 @@ footer .logo{display:inline-block}
 
   section.content-section{padding:49px 0}
 
-  .categories,.packs,.packs-ps4{
-    grid-template-columns:1fr;
-    gap:13px;
-  }
-
+  .categories,.packs,.packs-ps4{grid-template-columns:1fr;gap:13px}
   .card{padding:21px}
 
   .benefits{grid-template-columns:1fr 1fr;gap:10px}
@@ -794,20 +776,21 @@ footer .logo{display:inline-block}
 
 <div class="reveal">
 
-<span class="eyebrow">🎄 MASTEROFFICIAL · EDICIÓN NAVIDEÑA 2026 ❄️</span>
+<span class="eyebrow">🎄 MASTEROFFICIAL · NAVIDAD GAMER 2026 ❄️</span>
 
-<h1>La Navidad se juega en <span>MasterOficial.</span></h1>
+<h1>Esta Navidad, regalate una experiencia <span>Gamer.</span></h1>
 
 <p class="intro">
-Descubrí nuestros packs digitales para PlayStation.
-Elegí tu experiencia, conocé todo lo que incluye cada opción
-y recibí atención personalizada de nuestro equipo.
+La magia de la Navidad también se vive jugando.
+Descubrí nuestros packs digitales para PlayStation,
+elegí tu experiencia y recibí atención personalizada
+de nuestro equipo.
 </p>
 
 <div class="actions">
-<a class="btn wa-link" href="#contacto"
-data-message="Hola, llegué desde la web oficial de MasterOficial y quiero conocer los packs disponibles.">
-🎁 Consultar por WhatsApp ↗
+<a class="btn christmas-btn wa-link" href="#contacto"
+data-message="Hola, llegué desde la web oficial de MasterOficial y quiero conocer los packs disponibles de Navidad 2026.">
+🎁 Quiero mi pack navideño ↗
 </a>
 
 <a class="btn secondary" href="#packs-ps4">
@@ -817,15 +800,15 @@ Explorar los packs ↓
 
 <div class="trust">
 <div>
-<strong>Atención personalizada</strong>
+<strong>🎅 Atención personalizada</strong>
 Te guiamos durante el proceso de instalación.
 </div>
 <div>
-<strong>Atención regional</strong>
+<strong>🌎 Atención regional</strong>
 Consultas desde Argentina y otros países de Latinoamérica.
 </div>
 <div>
-<strong>Experiencia y compromiso</strong>
+<strong>⭐ Experiencia y compromiso</strong>
 Más de 5 años acompañando a nuestra comunidad gamer.
 </div>
 </div>
@@ -836,10 +819,12 @@ Más de 5 años acompañando a nuestra comunidad gamer.
 <div class="console-art">
 <div class="console-ring"></div>
 <div class="controller" aria-hidden="true">🎮</div>
+<div class="gift-scene" aria-hidden="true">🎁</div>
+<div class="tree-scene" aria-hidden="true">🎄</div>
 </div>
 
 <h2>MASTER<span class="gradient-text">GAMING</span></h2>
-<p>🎄 Edición especial de Navidad 🎄</p>
+<p>🎄 La magia gamer de esta Navidad 🎄</p>
 
 <div class="mini-stats">
 <div class="mini-stat"><strong>05</strong><span>PACKS</span></div>
@@ -859,7 +844,7 @@ Más de 5 años acompañando a nuestra comunidad gamer.
 <div class="section-head reveal">
 <span class="section-kicker">🎄 Especial Navidad 2026</span>
 <h2>Packs para tu <span class="gradient-text">PlayStation 4</span></h2>
-<p>Elegí tu pack y descubrí todo lo que tenemos preparado para vos.</p>
+<p>Esta Navidad, elegí tu pack y descubrí todo lo que tenemos preparado para vos.</p>
 </div>
 
 <div class="packs-ps4">
@@ -956,6 +941,11 @@ Consultar Pack Full PS4 ↗
 
 </div>
 
+<div class="christmas-banner reveal">
+<h3>🎅 Esta Navidad, la diversión viene en forma de regalo 🎁</h3>
+<p>Elegí tu pack PlayStation y consultá con nuestro equipo todas las opciones disponibles.</p>
+</div>
+
 <div class="pack-internet reveal">
 <span style="font-size:22px">🌐</span>
 <div>
@@ -972,7 +962,7 @@ Ninguno de estos packs implica perder la conectividad a Internet de tu consola.
 <section class="content-section" id="catalogo">
 <div class="container">
 <div class="section-head reveal">
-<span class="section-kicker">Explorá nuestros servicios</span>
+<span class="section-kicker">🎁 Explorá nuestros servicios</span>
 <h2>Productos <span class="gradient-text">disponibles</span></h2>
 <p>Elegí una categoría y nuestro equipo te ayuda con los detalles.</p>
 </div>
@@ -1029,7 +1019,7 @@ Consultar con soporte técnico ↗
 <div class="container">
 
 <div class="section-head reveal">
-<span class="section-kicker">🎁 Elegí tu experiencia</span>
+<span class="section-kicker">🎄 Elegí tu regalo gamer</span>
 <h2>Packs para tu <span class="gradient-text">PlayStation 3</span></h2>
 <p>Conocé nuestras opciones y elegí el pack ideal para tu consola.</p>
 </div>
@@ -1094,7 +1084,7 @@ Consultar Pack Full ↗
 <section class="content-section" id="ventajas">
 <div class="container">
 <div class="section-head reveal">
-<span class="section-kicker">La experiencia MasterOficial</span>
+<span class="section-kicker">⭐ La experiencia MasterOficial</span>
 <h2>¿Por qué <span class="gradient-text">elegirnos?</span></h2>
 <p>Información clara y acompañamiento durante todo el proceso.</p>
 </div>
@@ -1191,7 +1181,7 @@ los detalles antes de tomar una decisión.
 <details>
 <summary>¿Los packs de PS4 hacen que pierda Internet?</summary>
 <p>
-No. Según las condiciones informadas para estos packs,
+Según las condiciones informadas para estos packs,
 no se pierde la conectividad a Internet de la consola.
 Si tenés dudas sobre tu modelo, consultanos antes de comenzar.
 </p>
@@ -1262,7 +1252,7 @@ y soporte técnico a clientes de distintos países de Latinoamérica.
 
 </div>
 
-<a class="btn wa-link" href="#contacto"
+<a class="btn christmas-btn wa-link" href="#contacto"
 data-message="Hola, llegué desde la web oficial de MasterOficial y quiero comunicarme con el equipo técnico.">
 🎁 Consultar por WhatsApp ↗
 </a>
